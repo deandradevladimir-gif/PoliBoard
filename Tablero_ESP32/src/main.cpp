@@ -22,7 +22,7 @@
 #define NUM_LEDS_CONTADORES (NUM_DIGITOS_CONTADORES * LEDS_POR_DIGITO)
 
 // SOLUCIÓN 1: Nivel de brillo aumentado para la cancha (máximo 255)
-#define BRIGHTNESS 200
+#define BRIGHTNESS 150
 
 // Arreglos de memoria para controlar cada segmento LED individualmente
 CRGB leds_cronometro[NUM_LEDS_CRONOMETRO];
