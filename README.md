@@ -21,9 +21,19 @@
 
 ## Sobre el proyecto
 
-PoliBoard es un **marcador para partidos de la facultad** hecho desde cero: un **ESP32** dibuja los números en tiras de LEDs direccionables y una **app Flutter** lo controla por **Bluetooth Low Energy**. Muestra el cronómetro, el puntaje de local y visitante, las faltas de cada equipo y el período.
+PoliBoard es un **marcador para partidos** desarrollado en la **Facultad Politécnica de la Universidad Nacional del Este (UNE)**: un **ESP32** dibuja los números en tiras de LEDs direccionables y una **app Flutter** lo controla por **Bluetooth Low Energy**. Muestra el cronómetro, el puntaje de local y visitante, las faltas de cada equipo y el período.
 
 El proyecto cubre las dos partes: el firmware en C++ que maneja el hardware en tiempo real y la app móvil que lo controla.
+
+## Capturas de la app
+
+<table>
+  <tr>
+    <td align="center" width="33%"><img src="docs/screenshots/bienvenida.webp" alt="Pantalla de bienvenida" width="240" /><br/><sub><b>Bienvenida</b></sub></td>
+    <td align="center" width="33%"><img src="docs/screenshots/cronometro.webp" alt="Cronómetro" width="240" /><br/><sub><b>Cronómetro</b>: ajuste rápido o manual del tiempo</sub></td>
+    <td align="center" width="33%"><img src="docs/screenshots/marcador.webp" alt="Marcador" width="240" /><br/><sub><b>Marcador</b>: puntaje, faltas y período</sub></td>
+  </tr>
+</table>
 
 ## Funcionalidades
 
